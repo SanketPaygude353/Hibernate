@@ -9,12 +9,15 @@ import jakarta.persistence.Inheritance;
 import jakarta.persistence.InheritanceType;
 import jakarta.persistence.Table;
 
-@Entity
-@Table(name="employee")
-@Inheritance(strategy = InheritanceType.SINGLE_TABLE)
-@DiscriminatorColumn(name="employee")
-@DiscriminatorValue(value = "E")
+//@Entity   this is for single table
+//@Table(name="employee")
+//@Inheritance(strategy = InheritanceType.SINGLE_TABLE)
+//@DiscriminatorColumn(name="employee")
+//@DiscriminatorValue(value = "E")
 
+@Entity   
+@Table(name="employee3")
+@Inheritance(strategy = InheritanceType.JOINED)
 public abstract class Employee {
 	@Id
 	@Column(name="empId")

@@ -2,9 +2,10 @@ package com.phoenix.demos;
 
 import jakarta.persistence.DiscriminatorValue;
 import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
 
 @Entity
-@DiscriminatorValue(value="d")
+@Table(name="developer3")
 public class Developer extends Employee{
 	String skillSet;
 

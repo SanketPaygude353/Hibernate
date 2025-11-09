@@ -2,9 +2,10 @@ package com.phoenix.demos;
 
 import jakarta.persistence.DiscriminatorValue;
 import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
 
 @Entity
-@DiscriminatorValue(value="S")
+@Table(name="salesmanager3")
 public class SalesManager extends Employee{
 	float target;
 

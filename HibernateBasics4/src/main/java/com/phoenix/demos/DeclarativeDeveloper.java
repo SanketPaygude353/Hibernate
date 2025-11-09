@@ -2,9 +2,10 @@ package com.phoenix.demos;
 
 import jakarta.persistence.DiscriminatorValue;
 import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
 
 @Entity
-@DiscriminatorValue(value="dd")
+@Table(name="declarativedeveloper3")
 public class DeclarativeDeveloper extends Developer{
 	String language;
 
